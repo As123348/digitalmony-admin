@@ -1,0 +1,5 @@
+<div class="row g-3"><div class="col-lg-6"><div class="card-x"><h3>Fund request</h3>
+<form id="loadForm"><label class="lbl">Amount (₹)</label><input id="lwAmt" type="number" min="100" class="form-control mb-3" placeholder="e.g. 5000">
+<label class="lbl">Payment mode</label><select class="form-select mb-3"><option>UPI</option><option>IMPS</option><option>NEFT</option></select>
+<label class="lbl">Bank reference no.</label><input class="form-control mb-3" placeholder="UTR / reference number"><button class="btn-brand">Submit request</button></form></div></div>
+<div class="col-lg-6"><div class="card-x"><h3>Pay to</h3><div class="p-3 rounded-4 mb-3" style="background:#fff3e6;border:1px dashed #ffb566"><div class="small text-muted">Account name</div><b>Digital Mony Global</b><div class="small text-muted mt-2">UPI ID</div><b>pay@digitalmony</b></div><p class="text-muted small mb-0">Payment ke baad UTR number daalkar request bhejein. Admin approve karte hi wallet mein paisa aa jayega.</p></div></div></div>

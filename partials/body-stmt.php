@@ -1,0 +1,2 @@
+<div class="card-x"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Date</th><th>Details</th><th>Credit</th><th>Debit</th><th>Balance</th></tr></thead><tbody>
+<?php $b=4350; foreach(array_slice($TX,0,12) as $i=>$t){ $cr=$i%3==0; $b+=$cr?-$t['amt']:$t['amt']; ?><tr><td><?= $t['date'] ?></td><td><?= $t['svc'] ?> · <?= $t['id'] ?></td><td class="ok"><?= $cr?inr($t['amt']):'—' ?></td><td class="bad"><?= $cr?'—':inr($t['amt']) ?></td><td><b><?= inr(max($b,0)) ?></b></td></tr><?php } ?></tbody></table></div></div>

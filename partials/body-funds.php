@@ -1,0 +1,4 @@
+<div class="card-x"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Request</th><th>Retailer</th><th>Amount</th><th>Mode</th><th>Status</th><th>Action</th></tr></thead><tbody>
+<?php $f=[['FR-2201','Rohit Sharma',10000,'UPI','Pending'],['FR-2200','Anita Verma',5000,'IMPS','Pending'],['FR-2199','Imran Khan',20000,'NEFT','Approved'],['FR-2198','Pooja Singh',2500,'UPI','Rejected']];
+foreach($f as $r): ?><tr><td><b><?= $r[0] ?></b></td><td><?= $r[1] ?></td><td><?= inr($r[2]) ?></td><td><?= $r[3] ?></td><td class="stc"><?= badge($r[4]) ?></td>
+<td><?php if($r[4]==='Pending'): ?><button class="btn btn-sm btn-success act" data-a="ok">Approve</button> <button class="btn btn-sm btn-outline-danger act" data-a="no">Reject</button><?php else: ?>Done<?php endif; ?></td></tr><?php endforeach; ?></tbody></table></div></div>
